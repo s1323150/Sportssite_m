@@ -16,31 +16,33 @@
 </div>
 </header>
 <main class="main-content"><div class="container">
+
+
+<!-- 変更後（.page-hero の中にパンくずを入れ、&gt; を削除） -->
 <section aria-label="ページヘッダー" class="page-hero">
-<div class="container">
-<div class="page-hero-inner">
-<div class="page-hero-text">
-<p>GEAR UP FOR YOUR NEXT STEP.</p>
-<h1>Products</h1>
-<p>あなたの挑戦を支える、スポーツウェアとシューズ。</p>
-</div>
-</div>
-</div>
+  <div class="container">
+    <div class="page-hero-inner">
+      <div class="page-hero-text">
+        <p>GEAR UP FOR YOUR NEXT STEP.</p>
+        <h1>Products</h1>
+        <p>あなたの挑戦を支える、スポーツウェアとシューズ。</p>
+      </div>
+    </div>
+    <nav aria-label="パンくずリスト" class="breadcrumb">
+      <ol class="breadcrumb-list">
+        <li><a href="index.html">Home</a></li>
+        <li aria-current="page">Products</li>
+      </ol>
+    </nav>
+  </div>
 </section>
-<nav aria-label="パンくずリスト" class="breadcrumb">
-<div class="container">
-<ol class="breadcrumb-list">
-<li><a href="index.html">Home</a></li>
-<li aria-current="page">&gt; Products</li>
-</ol>
-</div>
-</nav>
+
+
 <section class="products-section">
 <div class="container">
 <aside class="sidebar">
 <nav aria-label="商品カテゴリー">
 <ul class="sidebar-list">
-<li><a class="sidebar-link" href="index.html">
 
 </ul>
 </nav>
