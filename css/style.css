@@ -1169,3 +1169,95 @@ nav[aria-label*="breadcrumb" i] {
     color: #f8fafc !important;
   }
 }
+/* ==========================================================================
+   パンくずリストのデザイン完全統一＆不要な「・」の削除
+   ========================================================================== */
+
+/* Productsページのパンくず下に出る空リストの黒丸「・」を非表示 */
+.products-section .sidebar-list:empty,
+.sidebar-list {
+  display: none !important;
+  list-style: none !important;
+  margin: 0 !important;
+  padding: 0 !important;
+}
+
+/* パンくずリスト全体の位置・余白・デザイン統一 */
+.breadcrumb,
+nav[aria-label="パンくずリスト"] {
+  display: block !important;
+  width: 100% !important;
+  max-width: 1080px !important;
+  margin: 0 auto 24px !important;
+  padding: 10px 24px !important;
+  background-color: #f1f5f9 !important;
+  border-radius: 8px !important;
+  box-shadow: none !important;
+  text-align: left !important;
+}
+
+.breadcrumb .container {
+  padding: 0 !important;
+  margin: 0 !important;
+}
+
+.breadcrumb ol,
+.breadcrumb ul,
+.breadcrumb-list {
+  display: flex !important;
+  flex-wrap: wrap !important;
+  align-items: center !important;
+  justify-content: flex-start !important;
+  gap: 8px !important;
+  list-style: none !important;
+  margin: 0 !important;
+  padding: 0 !important;
+}
+
+.breadcrumb li {
+  display: inline-flex !important;
+  align-items: center !important;
+  gap: 8px !important;
+  margin: 0 !important;
+  padding: 0 !important;
+  font-size: 13.5px !important;
+  line-height: 1.4 !important;
+  color: #475569 !important;
+}
+
+/* 区切り文字を「›」に統一 */
+.breadcrumb li + li::before {
+  content: "›" !important;
+  color: #94a3b8 !important;
+  font-weight: 700 !important;
+  font-size: 15px !important;
+}
+
+.breadcrumb a {
+  color: #1e40af !important;
+  font-weight: 700 !important;
+  text-decoration: none !important;
+}
+
+.breadcrumb a:hover {
+  text-decoration: underline !important;
+}
+
+.breadcrumb li[aria-current="page"] {
+  color: #0f172a !important;
+  font-weight: 600 !important;
+}
+
+/* ヒーローセクション内にあるパンくず（Access / Contact）の余白調整 */
+.page-hero .breadcrumb {
+  margin-top: 16px !important;
+  margin-bottom: 0 !important;
+  background-color: rgba(255, 255, 255, 0.12) !important;
+}
+.page-hero .breadcrumb a {
+  color: #93c5fd !important;
+}
+.page-hero .breadcrumb li,
+.page-hero .breadcrumb li[aria-current="page"] {
+  color: #f8fafc !important;
+}
