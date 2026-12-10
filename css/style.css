@@ -1038,6 +1038,7 @@ footer > div {
   }
 }
 
+
 /* パンくずリスト（Home > ページ名）の洗練された横並びデザイン */
 .breadcrumb,
 nav[aria-label*="パンくず"],
@@ -1087,6 +1088,36 @@ nav[aria-label*="breadcrumb" i] {
 .breadcrumb a:hover {
   text-decoration: underline !important;
 }
+
+/* ハンバーガーボタンを非表示にして常に横並びメニューを表示 */
+.hamburger,
+.hamburger-btn,
+.menu-toggle,
+#menu-btn {
+  display: none !important;
+}
+
+header nav.nav,
+header .nav-list {
+  display: flex !important;
+  flex-direction: row !important;
+  flex-wrap: wrap !important;
+  align-items: center !important;
+  justify-content: center !important;
+  gap: 8px 16px !important;
+  width: auto !important;
+  position: static !important;
+  opacity: 1 !important;
+  visibility: visible !important;
+  transform: none !important;
+}
+
+header .nav-list a {
+  white-space: nowrap !important;
+  padding: 6px 12px !important;
+  font-size: 0.95rem !important;
+}
+
 /* ==========================================================================
    スマホ画面（768px以下）でも白いボタン型メニューを綺麗な横一列に並べる上書き
    ========================================================================== */
@@ -1169,6 +1200,7 @@ nav[aria-label*="breadcrumb" i] {
     color: #f8fafc !important;
   }
 }
+
 /* ==========================================================================
    パンくずリストのデザイン完全統一＆不要な「・」の削除
    ========================================================================== */
@@ -1260,4 +1292,21 @@ nav[aria-label="パンくずリスト"] {
 .page-hero .breadcrumb li,
 .page-hero .breadcrumb li[aria-current="page"] {
   color: #f8fafc !important;
+}
+
+/* ==========================================================================
+   PC表示のみ：「店舗情報（Shop Information）」のテーブルを中央揃えにする
+   ========================================================================== */
+@media (min-width: 769px) {
+  .shop-info-table {
+    display: table !important;
+    width: auto !important;
+    margin: 16px auto !important;
+  }
+
+  .shop-info-table th,
+  .shop-info-table td {
+    text-align: center !important;
+    padding: 12px 24px !important;
+  }
 }
